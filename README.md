@@ -24,7 +24,7 @@ A MelonLoader mod for **Granny** that makes Granny temporarily faster and turns 
 
 ## Source code
 
-The C# source is included at `source/GrannyGetsAngry.cs`.
+The C# source is included in the repository root as `GrannyGetsAngry.cs`.
 
 The supplied source archive does not include a `.csproj` or build configuration, so this repository does not currently provide a one-click source build setup. The included DLL is the supplied prebuilt binary and has been copied without modification.
 
